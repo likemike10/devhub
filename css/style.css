@@ -1,0 +1,124 @@
+/* Global settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation bar */
+header {
+    background-color: #161b22;
+    border-bottom: 1px solid #30363d;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #58a6ff;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul a {
+    color: #c9d1d9;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav ul a:hover,
+nav ul a.active {
+    color: #58a6ff;
+}
+
+/* Main content */
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    flex: 1;
+}
+
+/* Hero section */
+.hero {
+    padding: 60px 0;
+    border-bottom: 1px solid #30363d;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #8b949e;
+}
+
+/* Cheat sheet section */
+.cheatsheet {
+    padding: 35px 0;
+}
+
+.cheatsheet h2 {
+    color: #f0883e;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #161b22;
+    border-top: 1px solid #30363d;
+    text-align: center;
+    padding: 20px;
+    color: #8b949e;
+    font-size: 14px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
