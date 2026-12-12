@@ -121,4 +121,101 @@ footer {
     .hero p {
         font-size: 16px;
     }
+    
 }
+/* HTML reference card layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 20px;
+}
+
+/* Individual reference cards */
+.element-card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 24px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+/* Card hover effect */
+.element-card:hover {
+    transform: translateY(-5px);
+    border-color: #58a6ff;
+}
+
+/* Category label */
+.category {
+    display: inline-block;
+    background-color: #21262d;
+    color: #8b949e;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* HTML tag */
+.element-card h3 {
+    color: #f0883e;
+    font-family: Consolas, monospace;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+/* Element name */
+.element-card h4 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Element description */
+.element-card p {
+    color: #8b949e;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* Code example */
+.element-card pre {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 12px;
+    overflow-x: auto;
+}
+
+/* Code text */
+.element-card code {
+    color: #7ee787;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+}
+/* Keep card content aligned */
+.element-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.element-card .category {
+    align-self: flex-start;
+}
+
+.element-card pre {
+    margin-top: auto;
+}
+/* Shared interactive controls */
+.tools { display: grid; gap: 12px; margin-bottom: 24px; }
+.tools input, button { font: inherit; color: inherit; background: #161b22; border: 1px solid #526071; border-radius: 8px; padding: 9px 14px; }
+.tools input { width: 100%; }
+button { cursor: pointer; }
+button:hover, button[aria-pressed="true"] { border-color: #58a6ff; color: #58a6ff; }
+:focus-visible { outline: 2px solid #58a6ff; outline-offset: 3px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.element-card[hidden] { display: none; }
+.copy-code { align-self: flex-end; margin-top: 12px; font-size: 13px; }
+.element-card h3 { overflow-wrap: anywhere; }
+.reference a { color: #58a6ff; }
