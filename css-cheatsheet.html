@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevHub | CSS Cheat Sheet</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">DevHub</a>
+
+            <ul>
+                <li><a href="index.html">HTML</a></li>
+                <li><a href="css-cheatsheet.html" class="active" aria-current="page">CSS</a></li>
+                <li><a href="javascript-cheatsheet.html">JavaScript</a></li>
+            </ul>
+            <button id="theme-toggle" type="button">Light mode</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>CSS Cheat Sheet</h1>
+            <p>Explore practical CSS concepts and code examples.</p>
+        </section>
+
+        <section class="cheatsheet">
+    <h2>CSS Reference</h2>
+
+    <div class="tools">
+    <label for="search">Search reference cards</label>
+    <input id="search" type="search" placeholder="Search concepts or code...">
+    <div class="filters" aria-label="Filter by category">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="visual" aria-pressed="false">Visual Style</button>
+        <button type="button" data-filter="spacing" aria-pressed="false">Box Model</button>
+        <button type="button" data-filter="layout" aria-pressed="false">Layout</button>
+        <button type="button" data-filter="text" aria-pressed="false">Text</button>
+        <button type="button" data-filter="responsive" aria-pressed="false">Responsive &amp; Effects</button>
+    </div>
+    <p id="results" role="status">20 reference cards</p>
+</div>
+<div class="card-grid">
+        <article class="element-card" data-category="visual">
+            <span class="category">Visual Style</span>
+            <h3>color</h3>
+            <h4>Text color</h4>
+            <p>Sets the foreground color.</p>
+            <pre><code>p { color: blue; }</code></pre>
+        </article>
+        <article class="element-card" data-category="visual">
+            <span class="category">Visual Style</span>
+            <h3>background-color</h3>
+            <h4>Background</h4>
+            <p>Sets the background color.</p>
+            <pre><code>body { background-color: #eee; }</code></pre>
+        </article>
+        <article class="element-card" data-category="visual">
+            <span class="category">Visual Style</span>
+            <h3>border</h3>
+            <h4>Border</h4>
+            <p>Draws a border around an element.</p>
+            <pre><code>div { border: 1px solid gray; }</code></pre>
+        </article>
+        <article class="element-card" data-category="visual">
+            <span class="category">Visual Style</span>
+            <h3>border-radius</h3>
+            <h4>Rounded corners</h4>
+            <p>Rounds the corners of a box.</p>
+            <pre><code>div { border-radius: 12px; }</code></pre>
+        </article>
+        <article class="element-card" data-category="visual">
+            <span class="category">Visual Style</span>
+            <h3>box-shadow</h3>
+            <h4>Shadow</h4>
+            <p>Adds a shadow around a box.</p>
+            <pre><code>div { box-shadow: 0 4px 8px #0003; }</code></pre>
+        </article>
+        <article class="element-card" data-category="spacing">
+            <span class="category">Box Model</span>
+            <h3>margin</h3>
+            <h4>Margin</h4>
+            <p>Adds space outside a border.</p>
+            <pre><code>p { margin: 16px; }</code></pre>
+        </article>
+        <article class="element-card" data-category="spacing">
+            <span class="category">Box Model</span>
+            <h3>padding</h3>
+            <h4>Padding</h4>
+            <p>Adds space inside a border.</p>
+            <pre><code>div { padding: 20px; }</code></pre>
+        </article>
+        <article class="element-card" data-category="spacing">
+            <span class="category">Box Model</span>
+            <h3>width</h3>
+            <h4>Width</h4>
+            <p>Sets the width of an element.</p>
+            <pre><code>img { width: 100%; }</code></pre>
+        </article>
+        <article class="element-card" data-category="spacing">
+            <span class="category">Box Model</span>
+            <h3>max-width</h3>
+            <h4>Maximum width</h4>
+            <p>Limits how wide an element can grow.</p>
+            <pre><code>main { max-width: 1200px; }</code></pre>
+        </article>
+        <article class="element-card" data-category="spacing">
+            <span class="category">Box Model</span>
+            <h3>box-sizing</h3>
+            <h4>Box sizing</h4>
+            <p>Includes padding and border in specified size with border-box.</p>
+            <pre><code>* { box-sizing: border-box; }</code></pre>
+        </article>
+        <article class="element-card" data-category="layout">
+            <span class="category">Layout</span>
+            <h3>display</h3>
+            <h4>Display</h4>
+            <p>Chooses a layout mode.</p>
+            <pre><code>nav { display: flex; }</code></pre>
+        </article>
+        <article class="element-card" data-category="layout">
+            <span class="category">Layout</span>
+            <h3>justify-content</h3>
+            <h4>Distribution</h4>
+            <p>Aligns items along the main flex axis.</p>
+            <pre><code>nav { justify-content: space-between; }</code></pre>
+        </article>
+        <article class="element-card" data-category="layout">
+            <span class="category">Layout</span>
+            <h3>align-items</h3>
+            <h4>Alignment</h4>
+            <p>Aligns items along the cross axis in flexbox.</p>
+            <pre><code>nav { align-items: center; }</code></pre>
+        </article>
+        <article class="element-card" data-category="layout">
+            <span class="category">Layout</span>
+            <h3>grid-template-columns</h3>
+            <h4>Grid columns</h4>
+            <p>Defines the columns of a grid.</p>
+            <pre><code>.grid { grid-template-columns: repeat(3, 1fr); }</code></pre>
+        </article>
+        <article class="element-card" data-category="layout">
+            <span class="category">Layout</span>
+            <h3>gap</h3>
+            <h4>Gap</h4>
+            <p>Adds spacing between grid or flex items.</p>
+            <pre><code>.grid { gap: 20px; }</code></pre>
+        </article>
+        <article class="element-card" data-category="text">
+            <span class="category">Text</span>
+            <h3>font-family</h3>
+            <h4>Font family</h4>
+            <p>Chooses the typeface.</p>
+            <pre><code>body { font-family: Arial, sans-serif; }</code></pre>
+        </article>
+        <article class="element-card" data-category="text">
+            <span class="category">Text</span>
+            <h3>font-size</h3>
+            <h4>Font size</h4>
+            <p>Sets the size of text.</p>
+            <pre><code>h1 { font-size: 2rem; }</code></pre>
+        </article>
+        <article class="element-card" data-category="text">
+            <span class="category">Text</span>
+            <h3>line-height</h3>
+            <h4>Line height</h4>
+            <p>Controls the height of text lines.</p>
+            <pre><code>p { line-height: 1.6; }</code></pre>
+        </article>
+        <article class="element-card" data-category="responsive">
+            <span class="category">Responsive &amp; Effects</span>
+            <h3>@media</h3>
+            <h4>Media query</h4>
+            <p>Applies rules when a condition matches.</p>
+            <pre><code>@media (max-width: 600px) { nav { display: block; } }</code></pre>
+        </article>
+        <article class="element-card" data-category="responsive">
+            <span class="category">Responsive &amp; Effects</span>
+            <h3>transition</h3>
+            <h4>Transition</h4>
+            <p>Animates changes to a property.</p>
+            <pre><code>button { transition: background-color 0.3s; }</code></pre>
+        </article>
+</div>
+</section>
+    <p class="reference">Further reading: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">MDN CSS documentation</a>.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DevHub | Learn. Code. Build.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevHub | JavaScript Cheat Sheet</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">DevHub</a>
+
+            <ul>
+                <li><a href="index.html">HTML</a></li>
+                <li><a href="css-cheatsheet.html">CSS</a></li>
+                <li><a href="javascript-cheatsheet.html" class="active" aria-current="page">JavaScript</a></li>
+            </ul>
+            <button id="theme-toggle" type="button">Light mode</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>JavaScript Cheat Sheet</h1>
+            <p>Explore practical JavaScript concepts and code examples.</p>
+        </section>
+
+        <section class="cheatsheet">
+    <h2>JavaScript Reference</h2>
+
+    <div class="tools">
+    <label for="search">Search reference cards</label>
+    <input id="search" type="search" placeholder="Search concepts or code...">
+    <div class="filters" aria-label="Filter by category">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="basics" aria-pressed="false">Basics</button>
+        <button type="button" data-filter="logic" aria-pressed="false">Logic</button>
+        <button type="button" data-filter="data" aria-pressed="false">Data</button>
+        <button type="button" data-filter="dom" aria-pressed="false">DOM</button>
+        <button type="button" data-filter="events" aria-pressed="false">Events &amp; Storage</button>
+    </div>
+    <p id="results" role="status">20 reference cards</p>
+</div>
+<div class="card-grid">
+        <article class="element-card" data-category="basics">
+            <span class="category">Basics</span>
+            <h3>let</h3>
+            <h4>Variable</h4>
+            <p>Declares a block-scoped variable that can be reassigned.</p>
+            <pre><code>let score = 10;</code></pre>
+        </article>
+        <article class="element-card" data-category="basics">
+            <span class="category">Basics</span>
+            <h3>const</h3>
+            <h4>Constant binding</h4>
+            <p>Declares a binding that cannot be reassigned.</p>
+            <pre><code>const name = &quot;Alex&quot;;</code></pre>
+        </article>
+        <article class="element-card" data-category="basics">
+            <span class="category">Basics</span>
+            <h3>typeof</h3>
+            <h4>Type checking</h4>
+            <p>Returns a string describing the operand type.</p>
+            <pre><code>typeof 42; // &quot;number&quot;</code></pre>
+        </article>
+        <article class="element-card" data-category="basics">
+            <span class="category">Basics</span>
+            <h3>===</h3>
+            <h4>Strict equality</h4>
+            <p>Compares values without type conversion.</p>
+            <pre><code>5 === &quot;5&quot;; // false</code></pre>
+        </article>
+        <article class="element-card" data-category="logic">
+            <span class="category">Logic</span>
+            <h3>if / else</h3>
+            <h4>Conditional</h4>
+            <p>Runs code depending on a condition.</p>
+            <pre><code>if (score &gt;= 50) { console.log(&quot;Pass&quot;); } else { console.log(&quot;Fail&quot;); }</code></pre>
+        </article>
+        <article class="element-card" data-category="logic">
+            <span class="category">Logic</span>
+            <h3>for</h3>
+            <h4>For loop</h4>
+            <p>Repeats code using a counter or condition.</p>
+            <pre><code>for (let i = 0; i &lt; 3; i++) { console.log(i); }</code></pre>
+        </article>
+        <article class="element-card" data-category="logic">
+            <span class="category">Logic</span>
+            <h3>while</h3>
+            <h4>While loop</h4>
+            <p>Repeats while a condition is true.</p>
+            <pre><code>let n = 0; while (n &lt; 3) { n++; }</code></pre>
+        </article>
+        <article class="element-card" data-category="logic">
+            <span class="category">Logic</span>
+            <h3>function</h3>
+            <h4>Function</h4>
+            <p>Defines reusable code.</p>
+            <pre><code>function add(a, b) { return a + b; }</code></pre>
+        </article>
+        <article class="element-card" data-category="data">
+            <span class="category">Data</span>
+            <h3>Array</h3>
+            <h4>Array</h4>
+            <p>Stores an ordered collection of values.</p>
+            <pre><code>const colors = [&quot;red&quot;, &quot;blue&quot;];</code></pre>
+        </article>
+        <article class="element-card" data-category="data">
+            <span class="category">Data</span>
+            <h3>Object</h3>
+            <h4>Object</h4>
+            <p>Stores named properties.</p>
+            <pre><code>const user = { name: &quot;Alex&quot; };</code></pre>
+        </article>
+        <article class="element-card" data-category="data">
+            <span class="category">Data</span>
+            <h3>push()</h3>
+            <h4>Append</h4>
+            <p>Adds an item to the end of an array.</p>
+            <pre><code>colors.push(&quot;green&quot;);</code></pre>
+        </article>
+        <article class="element-card" data-category="data">
+            <span class="category">Data</span>
+            <h3>filter()</h3>
+            <h4>Filter</h4>
+            <p>Creates an array of items passing a test.</p>
+            <pre><code>[1, 2, 3].filter(n =&gt; n &gt; 1);</code></pre>
+        </article>
+        <article class="element-card" data-category="data">
+            <span class="category">Data</span>
+            <h3>map()</h3>
+            <h4>Map</h4>
+            <p>Creates an array by transforming each item.</p>
+            <pre><code>[1, 2, 3].map(n =&gt; n * 2);</code></pre>
+        </article>
+        <article class="element-card" data-category="dom">
+            <span class="category">DOM</span>
+            <h3>querySelector()</h3>
+            <h4>Select element</h4>
+            <p>Finds the first element matching a CSS selector.</p>
+            <pre><code>document.querySelector(&quot;h1&quot;);</code></pre>
+        </article>
+        <article class="element-card" data-category="dom">
+            <span class="category">DOM</span>
+            <h3>querySelectorAll()</h3>
+            <h4>Select elements</h4>
+            <p>Finds all elements matching a CSS selector.</p>
+            <pre><code>document.querySelectorAll(&quot;.element-card&quot;);</code></pre>
+        </article>
+        <article class="element-card" data-category="dom">
+            <span class="category">DOM</span>
+            <h3>textContent</h3>
+            <h4>Text content</h4>
+            <p>Reads or replaces plain text inside an element.</p>
+            <pre><code>document.querySelector(&quot;h1&quot;).textContent = &quot;Hello&quot;;</code></pre>
+        </article>
+        <article class="element-card" data-category="dom">
+            <span class="category">DOM</span>
+            <h3>classList</h3>
+            <h4>Classes</h4>
+            <p>Adds, removes or toggles CSS classes.</p>
+            <pre><code>document.body.classList.toggle(&quot;light&quot;);</code></pre>
+        </article>
+        <article class="element-card" data-category="events">
+            <span class="category">Events &amp; Storage</span>
+            <h3>addEventListener()</h3>
+            <h4>Event listener</h4>
+            <p>Runs a function when an event occurs.</p>
+            <pre><code>button.addEventListener(&quot;click&quot;, () =&gt; alert(&quot;Hi&quot;));</code></pre>
+        </article>
+        <article class="element-card" data-category="events">
+            <span class="category">Events &amp; Storage</span>
+            <h3>input event</h3>
+            <h4>Live input</h4>
+            <p>Runs when a user changes an input value.</p>
+            <pre><code>field.addEventListener(&quot;input&quot;, () =&gt; console.log(field.value));</code></pre>
+        </article>
+        <article class="element-card" data-category="events">
+            <span class="category">Events &amp; Storage</span>
+            <h3>localStorage</h3>
+            <h4>Local storage</h4>
+            <p>Stores string data across browser sessions.</p>
+            <pre><code>localStorage.setItem(&quot;theme&quot;, &quot;dark&quot;);</code></pre>
+        </article>
+</div>
+</section>
+    <p class="reference">Further reading: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">MDN JavaScript documentation</a>.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DevHub | Learn. Code. Build.</p>
+    </footer>
+
+</body>
+</html>

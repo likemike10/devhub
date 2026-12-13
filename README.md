@@ -1,26 +1,20 @@
 # DevHub
 
-A personal web development reference website created for
-the Web and Internet Fundamentals course.
+A personal web development reference website for Web and Internet Fundamentals.
 
-## Project Pages
+## Pages
+- HTML cheat sheet: 20 elements
+- CSS cheat sheet: 20 properties and concepts
+- JavaScript cheat sheet: 20 concepts
 
-- HTML Cheat Sheet
-- CSS Cheat Sheet
-- JavaScript Cheat Sheet
+## Features
+Responsive cards, live search, category filters, result counts, copy buttons and a persistent theme preference. Examples are illustrative snippets, not live forms or media players.
 
-## Technologies
+## Run locally
+Open index.html or use a local web server (recommended for clipboard access). No dependencies are required.
 
-- HTML5
-- CSS3
-- JavaScript
-- Git and GitHub
+## References
+Further reading links to MDN Web Docs appear on each page.
 
-## Project Status
-
-Currently under development.
-
-## Purpose
-
-To create a responsive and interactive website that
-helps students learn and reference web development concepts.
+## Deployment
+GitHub Pages can serve the main branch from the repository root.
