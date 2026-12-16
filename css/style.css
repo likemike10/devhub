@@ -219,3 +219,20 @@ button:hover, button[aria-pressed="true"] { border-color: #58a6ff; color: #58a6f
 .copy-code { align-self: flex-end; margin-top: 12px; font-size: 13px; }
 .element-card h3 { overflow-wrap: anywhere; }
 .reference a { color: #58a6ff; }
+[data-category="structure"] .category, [data-category="layout"] .category, [data-category="dom"] .category { color: #58a6ff; }
+[data-category="media"] .category, [data-category="visual"] .category { color: #bc8cff; }
+[data-category="lists"] .category, [data-category="data"] .category { color: #7ee787; }
+[data-category="forms"] .category, [data-category="events"] .category { color: #f7df1e; }
+[data-category="text"] .category { color: #f0883e; }
+/* Light theme */
+body.light { background: #f4f7fb; color: #243247; }
+.light header, .light footer, .light .element-card, .light button, .light input { background: #fff; border-color: #aebdcd; }
+.light .hero h1, .light .element-card h4 { color: #182435; }
+.light .hero p, .light .element-card p, .light footer { color: #46566a; }
+.light nav a, .light .reference a, .light button[aria-pressed="true"] { color: #0759b1; }
+.light .cheatsheet h2, .light .element-card h3 { color: #9a4209; }
+.light .category { background: #e6edf5; color: #34465d; }
+.light .element-card pre { background: #edf2f7; border-color: #aebdcd; }
+.light .element-card code { color: #14632d; }
+@media (max-width: 600px) { .hero { padding: 32px 0; } nav ul { flex-wrap: wrap; justify-content: center; } .element-card { padding: 18px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .element-card:hover { transform: none; } }

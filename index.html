@@ -15,10 +15,11 @@
             <a href="index.html" class="logo">DevHub</a>
 
             <ul>
-                <li><a href="index.html" class="active">HTML</a></li>
+                <li><a href="index.html" class="active" aria-current="page">HTML</a></li>
                 <li><a href="css-cheatsheet.html">CSS</a></li>
                 <li><a href="javascript-cheatsheet.html">JavaScript</a></li>
             </ul>
+            <button id="theme-toggle" type="button">Light mode</button>
         </nav>
     </header>
 
@@ -31,7 +32,20 @@
         <section class="cheatsheet">
     <h2>HTML Elements</h2>
 
-    <div class="card-grid">
+    <div class="tools">
+    <label for="search">Search reference cards</label>
+    <input id="search" type="search" placeholder="Search concepts or code...">
+    <div class="filters" aria-label="Filter by category">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="structure" aria-pressed="false">Structure</button>
+        <button type="button" data-filter="text" aria-pressed="false">Text</button>
+        <button type="button" data-filter="media" aria-pressed="false">Links and Media</button>
+        <button type="button" data-filter="lists" aria-pressed="false">Lists and Tables</button>
+        <button type="button" data-filter="forms" aria-pressed="false">Forms</button>
+    </div>
+    <p id="results" role="status">20 reference cards</p>
+</div>
+<div class="card-grid">
 
         <!-- Heading Card -->
         <article class="element-card" data-category="text">
@@ -109,7 +123,7 @@
     Content
 &lt;/div&gt;</code></pre>
 </article>
- <article class="element-card" data-category="text">
+        <article class="element-card" data-category="text">
             <span class="category">Text</span>
             <h3>&lt;strong&gt;</h3>
             <h4>Strong text</h4>
@@ -162,8 +176,57 @@
   &lt;li&gt;First&lt;/li&gt;
 &lt;/ol&gt;</code></pre>
         </article>
+        <article class="element-card" data-category="lists">
+            <span class="category">Lists and Tables</span>
+            <h3>&lt;li&gt;</h3>
+            <h4>List item</h4>
+            <p>Defines an item in a list.</p>
+            <pre><code>&lt;li&gt;CSS&lt;/li&gt;</code></pre>
+        </article>
+        <article class="element-card" data-category="lists">
+            <span class="category">Lists and Tables</span>
+            <h3>&lt;table&gt;</h3>
+            <h4>Table</h4>
+            <p>Organizes data into rows and columns.</p>
+            <pre><code>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Alex&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+        </article>
+        <article class="element-card" data-category="forms">
+            <span class="category">Forms</span>
+            <h3>&lt;form&gt;</h3>
+            <h4>Form</h4>
+            <p>Groups controls for submitting data.</p>
+            <pre><code>&lt;form action=&quot;/submit&quot; method=&quot;post&quot;&gt;
+  &lt;input name=&quot;username&quot;&gt;
+&lt;/form&gt;</code></pre>
+        </article>
+        <article class="element-card" data-category="forms">
+            <span class="category">Forms</span>
+            <h3>&lt;input&gt;</h3>
+            <h4>Input</h4>
+            <p>Collects user input.</p>
+            <pre><code>&lt;input type=&quot;text&quot; name=&quot;name&quot;&gt;</code></pre>
+        </article>
+        <article class="element-card" data-category="forms">
+            <span class="category">Forms</span>
+            <h3>&lt;label&gt;</h3>
+            <h4>Label</h4>
+            <p>Associates text with a form control.</p>
+            <pre><code>&lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;
+&lt;input id=&quot;email&quot; type=&quot;email&quot;&gt;</code></pre>
+        </article>
+        <article class="element-card" data-category="forms">
+            <span class="category">Forms</span>
+            <h3>&lt;button&gt;</h3>
+            <h4>Button</h4>
+            <p>Provides an interactive control.</p>
+            <pre><code>&lt;button type=&quot;button&quot;&gt;Click me&lt;/button&gt;</code></pre>
+        </article>
     </div>
 </section>
+    <p class="reference">Further reading: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN HTML documentation</a>.</p>
     </main>
 
     <footer>
